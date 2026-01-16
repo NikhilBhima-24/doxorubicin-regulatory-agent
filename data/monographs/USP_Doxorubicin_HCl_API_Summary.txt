@@ -1,0 +1,36 @@
+USP MONOGRAPH SUMMARY
+Drug Substance: Doxorubicin Hydrochloride (API)
+
+Source:
+Public pharmacopeial summaries, FDA labels, and DrugBank.
+(USP-NF official monograph is subscription-based.)
+
+1. Description
+Doxorubicin Hydrochloride is an anthracycline antibiotic used as an antineoplastic agent.
+
+2. Identification
+• Identification by HPLC retention time comparison with reference standard
+• UV absorption spectrum consistent with doxorubicin hydrochloride
+
+3. Assay
+• Content: 98.0% – 102.0% (on anhydrous basis)
+
+4. Impurities
+• Daunorubicin (Impurity A): Not More Than (NMT) 1.0%
+• Doxorubicinone: NMT 0.5%
+• Any unspecified individual impurity: NMT 0.2%
+• Total impurities: Within pharmacopeial limits
+
+5. pH
+• pH range: 4.0 – 5.5
+
+6. Water Content
+• Controlled as per pharmacopeial requirements
+
+7. Storage
+• Store at controlled room temperature
+• Protect from light
+
+Note:
+This summary captures pharmacopeial quality requirements relevant for
+CMC compliance and deviation detection.

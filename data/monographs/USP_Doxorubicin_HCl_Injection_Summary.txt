@@ -1,0 +1,41 @@
+USP MONOGRAPH SUMMARY
+Drug Product: Doxorubicin Hydrochloride Injection (Liposomal / Injectable)
+
+Source:
+Public pharmacopeial summaries, FDA drug labels, and regulatory assessment reports.
+(USP-NF official monograph is subscription-based.)
+
+1. Dosage Form
+• Sterile injectable preparation for intravenous administration
+
+2. Identification
+• Identification by HPLC method
+• UV absorbance consistent with doxorubicin hydrochloride
+
+3. Assay
+• 95.0% – 105.0% of the labeled amount
+
+4. Impurities
+• Daunorubicin impurity must be monitored and reported
+• Total impurities must comply with pharmacopeial limits
+
+5. pH
+• pH range: 3.0 – 5.5
+
+6. Sterility
+• Must comply with USP <71> Sterility Tests
+
+7. Bacterial Endotoxins
+• Must comply with USP <85> Bacterial Endotoxins Test
+
+8. Particulate Matter
+• Must comply with USP <788> for injectable preparations
+
+9. Storage
+• Store under refrigerated conditions
+• Protect from light
+• Avoid freezing
+
+Note:
+This summary is used to validate CMC specifications, impurity limits,
+sterility requirements, and assay compliance in regulatory submissions.
